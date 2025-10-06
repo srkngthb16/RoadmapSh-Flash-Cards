@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flash Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="title">Flash Cards</h1>
+
+    <div class="progress-row">
+      <div class="progress">
+        <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+      </div>
+      <div class="progress-meta">
+        <span id="progressPercent">0%</span>
+        <span id="progressCount">0 of 0</span>
+      </div>
+    </div>
+
+    <section class="card-wrap">
+      <article class="card" id="card">
+        <div class="card-face card-front" id="cardFront">Question</div>
+        <div class="card-face card-back" id="cardBack">Answer</div>
+      </article>
+
+      <div class="controls">
+        <button id="prevBtn" class="btn">‹ Previous</button>
+        <button id="flipBtn" class="btn primary">Show Answer</button>
+        <button id="nextBtn" class="btn">Next ›</button>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      Use ← and → to navigate, Space or Enter to flip.
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
